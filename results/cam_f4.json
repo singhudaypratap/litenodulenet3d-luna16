@@ -1,0 +1,7 @@
+{
+ "nodules": 220,
+ "largest_gap_between_sum_of_cells_and_output": 3.814697265625e-06,
+ "nearest_cell_mean": -0.02913966402411461,
+ "other_cells_mean": 0.11573254317045212,
+ "nearest_cell_positive_share": 0.19090909090909092
+}

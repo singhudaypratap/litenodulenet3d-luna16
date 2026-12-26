@@ -1,0 +1,37 @@
+{
+ "block1": {
+  "cells_per_side_for_32": 16,
+  "sees_voxels": 5,
+  "centre_voxel": 48.0,
+  "stride": 2,
+  "cell": 24
+ },
+ "block2": {
+  "cells_per_side_for_32": 8,
+  "sees_voxels": 9,
+  "centre_voxel": 48.0,
+  "stride": 4,
+  "cell": 12
+ },
+ "block3": {
+  "cells_per_side_for_32": 8,
+  "sees_voxels": 17,
+  "centre_voxel": 48.0,
+  "stride": 4,
+  "cell": 12
+ },
+ "block4": {
+  "cells_per_side_for_32": 4,
+  "sees_voxels": 25,
+  "centre_voxel": 48.0,
+  "stride": 8,
+  "cell": 6
+ },
+ "block5": {
+  "cells_per_side_for_32": 4,
+  "sees_voxels": 41,
+  "centre_voxel": 48.0,
+  "stride": 8,
+  "cell": 6
+ }
+}

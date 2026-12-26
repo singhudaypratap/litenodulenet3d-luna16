@@ -1,0 +1,159 @@
+{
+ "rules": {
+  "10|pl_balanced": {
+   "n": 5024,
+   "nodule": 3018,
+   "outlined": 617,
+   "other": 636,
+   "false": 753,
+   "pool_nodules": 5674,
+   "expected": 5024.489292642879,
+   "nodule_share": 0.6007165605095541,
+   "outlined_share": 0.12281050955414012,
+   "other_share": 0.1265923566878981,
+   "false_share": 0.14988057324840764,
+   "recall": 0.5318998942544941,
+   "mean_n": 1004.8
+  },
+  "10|pl_prevalence": {
+   "n": 2513,
+   "nodule": 2011,
+   "outlined": 225,
+   "other": 142,
+   "false": 135,
+   "pool_nodules": 5674,
+   "expected": 5024.489292642879,
+   "nodule_share": 0.8002387584560287,
+   "outlined_share": 0.08953442101074413,
+   "other_share": 0.05650616792678074,
+   "false_share": 0.05372065260644648,
+   "recall": 0.3544236869933028,
+   "mean_n": 502.6
+  },
+  "10|pl_threshold": {
+   "n": 15103,
+   "nodule": 4209,
+   "outlined": 1496,
+   "other": 2627,
+   "false": 6771,
+   "pool_nodules": 5674,
+   "expected": 5024.489292642879,
+   "nodule_share": 0.278686353704562,
+   "outlined_share": 0.09905316824471959,
+   "other_share": 0.1739389525259882,
+   "false_share": 0.4483215255247302,
+   "recall": 0.7418047232992597,
+   "mean_n": 3020.6
+  },
+  "2.5|pl_balanced": {
+   "n": 5904,
+   "nodule": 2866,
+   "outlined": 717,
+   "other": 806,
+   "false": 1515,
+   "pool_nodules": 6073,
+   "expected": 5903.881173014188,
+   "nodule_share": 0.4854336043360434,
+   "outlined_share": 0.12144308943089431,
+   "other_share": 0.13651761517615177,
+   "false_share": 0.25660569105691056,
+   "recall": 0.4719249135517866,
+   "mean_n": 1180.8
+  },
+  "2.5|pl_prevalence": {
+   "n": 2951,
+   "nodule": 2032,
+   "outlined": 333,
+   "other": 244,
+   "false": 342,
+   "pool_nodules": 6073,
+   "expected": 5903.881173014188,
+   "nodule_share": 0.6885801423246357,
+   "outlined_share": 0.11284310403253135,
+   "other_share": 0.08268383598780074,
+   "false_share": 0.1158929176550322,
+   "recall": 0.3345957516877984,
+   "mean_n": 590.2
+  },
+  "2.5|pl_threshold": {
+   "n": 13230,
+   "nodule": 3540,
+   "outlined": 1148,
+   "other": 1911,
+   "false": 6631,
+   "pool_nodules": 6073,
+   "expected": 5903.881173014188,
+   "nodule_share": 0.2675736961451247,
+   "outlined_share": 0.08677248677248678,
+   "other_share": 0.14444444444444443,
+   "false_share": 0.5012093726379441,
+   "recall": 0.5829079532356332,
+   "mean_n": 2646.0
+  },
+  "5|pl_balanced": {
+   "n": 12227,
+   "nodule": 6363,
+   "outlined": 1475,
+   "other": 1567,
+   "false": 2822,
+   "pool_nodules": 11803,
+   "expected": 12227.968547033948,
+   "nodule_share": 0.5204056596057904,
+   "outlined_share": 0.12063466099615605,
+   "other_share": 0.1281589923938824,
+   "false_share": 0.23080068700417108,
+   "recall": 0.5391002287554012,
+   "mean_n": 1222.7
+  },
+  "5|pl_prevalence": {
+   "n": 6113,
+   "nodule": 4485,
+   "outlined": 623,
+   "other": 403,
+   "false": 602,
+   "pool_nodules": 11803,
+   "expected": 12227.968547033948,
+   "nodule_share": 0.7336823163749386,
+   "outlined_share": 0.10191395386880418,
+   "other_share": 0.06592507770325536,
+   "false_share": 0.0984786520530018,
+   "recall": 0.37998813860882824,
+   "mean_n": 611.3
+  },
+  "5|pl_threshold": {
+   "n": 29359,
+   "nodule": 8077,
+   "outlined": 2738,
+   "other": 4923,
+   "false": 13621,
+   "pool_nodules": 11803,
+   "expected": 12227.968547033948,
+   "nodule_share": 0.2751115501209169,
+   "outlined_share": 0.09325930719711162,
+   "other_share": 0.16768282298443407,
+   "false_share": 0.46394631969753736,
+   "recall": 0.6843175463865119,
+   "mean_n": 2935.9
+  }
+ },
+ "prior": {
+  "10": {
+   "prevalence": 0.002085945053126781,
+   "at_09": 0.053422436644983605,
+   "at_095": 0.10645998092131337,
+   "precision_09": 0.280941166123674
+  },
+  "2.5": {
+   "prevalence": 0.0020638781503169988,
+   "at_09": 0.05288571676529992,
+   "at_095": 0.10544908036951697,
+   "precision_09": 0.2744672454346843
+  },
+  "5": {
+   "prevalence": 0.002058815807087225,
+   "at_09": 0.05276272218075997,
+   "at_095": 0.105217681852107,
+   "precision_09": 0.28769363613306737
+  }
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "candidates": 13000,
+ "largest_difference": 1.1026859283447266e-06,
+ "ms_cpu_per_cube": {
+  "torch": 2.127013857,
+  "openvino": 0.8866915251538465,
+  "kernel": 0.3992596634615381
+ }
+}

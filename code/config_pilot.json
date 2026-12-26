@@ -1,0 +1,40 @@
+{
+ "norm_mean": 0.3,
+ "norm_sd": 0.3,
+ "batch": 64,
+ "weight_decay": 0.0001,
+ "ema_decay": 0.99,
+ "warmup": 50,
+ "infer_batch": 32,
+ "unlab_ratio": 1,
+ "aug": {
+  "weak": {
+   "contrast": 0.1,
+   "brightness": 0.05,
+   "noise_sd": 0.0
+  },
+  "strong": {
+   "contrast": 0.3,
+   "brightness": 0.1,
+   "noise_sd": 0.05
+  }
+ },
+ "pseudo": {
+  "tau": 0.9,
+  "balanced_multiple": 1.0,
+  "q": 0.5,
+  "band": 3.0
+ },
+ "mt_weight": 10.0,
+ "fixmatch_tau": 0.95,
+ "fixmatch_weight": 1.0,
+ "stage1": {
+  "iters": 1000,
+  "lr": 0.003
+ },
+ "stage2": {
+  "iters": 600,
+  "lr": 0.0003
+ },
+ "engine": "openvino"
+}

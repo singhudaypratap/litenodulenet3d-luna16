@@ -1,0 +1,951 @@
+{
+ "settings": {
+  "bootstrap": 2000,
+  "seed": 20261225
+ },
+ "skipped": {},
+ "n": {
+  "centred": 1166,
+  "shifted": 1166
+ },
+ "rows": [
+  {
+   "cond": "centred",
+   "net": "full",
+   "method": "gradcam_usual",
+   "pointing": 0.07289879931389365,
+   "pointing_lo": 0.057857495329738114,
+   "pointing_hi": 0.08953023066169616,
+   "gain": 1.172871621052494,
+   "gain_lo": 1.1343106288535922,
+   "gain_hi": 1.2140456967435205,
+   "empty": 0.0
+  },
+  {
+   "cond": "centred",
+   "net": "full",
+   "method": "gradcam",
+   "pointing": 0.03344768439108062,
+   "pointing_lo": 0.023648500733658352,
+   "pointing_hi": 0.04461335457580092,
+   "gain": 0.1171597994421051,
+   "gain_lo": 0.10356218857340294,
+   "gain_hi": 0.13258859175669996,
+   "empty": 0.0
+  },
+  {
+   "cond": "centred",
+   "net": "full",
+   "method": "gradcam_mid",
+   "pointing": 0.032590051457975985,
+   "pointing_lo": 0.023235551949726183,
+   "pointing_hi": 0.04377744475579044,
+   "gain": 0.15852575979965755,
+   "gain_lo": 0.14589477987850413,
+   "gain_hi": 0.1853997545087572,
+   "empty": 0.010291595197255575
+  },
+  {
+   "cond": "centred",
+   "net": "full",
+   "method": "shap",
+   "pointing": 0.8567753001715266,
+   "pointing_lo": 0.8335997545085451,
+   "pointing_hi": 0.8809339136749408,
+   "gain": 20.43254034582396,
+   "gain_lo": 19.05974905165757,
+   "gain_hi": 21.457421407522304,
+   "empty": 0.0
+  },
+  {
+   "cond": "centred",
+   "net": "full",
+   "method": "ig",
+   "pointing": 0.9528301886792453,
+   "pointing_lo": 0.9400167095115681,
+   "pointing_hi": 0.9656433843702138,
+   "gain": 48.510933120341235,
+   "gain_lo": 44.16198216704809,
+   "gain_hi": 51.81036530307789,
+   "empty": 0.0
+  },
+  {
+   "cond": "centred",
+   "net": "full",
+   "method": "occlusion",
+   "pointing": 0.7169811320754716,
+   "pointing_lo": 0.6894498749467568,
+   "pointing_hi": 0.7436345025834646,
+   "gain": 24.22488431763611,
+   "gain_lo": 23.174564115879342,
+   "gain_hi": 25.51568138198937,
+   "empty": 0.0
+  },
+  {
+   "cond": "centred",
+   "net": "full",
+   "method": "centre_gaussian",
+   "pointing": 0.9974271012006861,
+   "pointing_lo": 0.9940622597585405,
+   "pointing_hi": 1.0,
+   "gain": 25.820431206700572,
+   "gain_lo": 25.182542699285108,
+   "gain_hi": 26.116032697286165,
+   "empty": 0.0
+  },
+  {
+   "cond": "centred",
+   "net": "full",
+   "method": "intensity",
+   "pointing": 0.11921097770154374,
+   "pointing_lo": 0.10025483161894755,
+   "pointing_hi": 0.1395552863596619,
+   "gain": 2.143039454770892,
+   "gain_lo": 2.0639995998806424,
+   "gain_hi": 2.243919958084368,
+   "empty": 0.0
+  },
+  {
+   "cond": "centred",
+   "net": "few",
+   "method": "gradcam_usual",
+   "pointing": 0.044596912521440824,
+   "pointing_lo": 0.031277131943776335,
+   "pointing_hi": 0.05857146039383409,
+   "gain": 1.095437296831974,
+   "gain_lo": 1.0427977564520108,
+   "gain_hi": 1.141247981054741,
+   "empty": 0.0
+  },
+  {
+   "cond": "centred",
+   "net": "few",
+   "method": "gradcam",
+   "pointing": 0.012006861063464836,
+   "pointing_lo": 0.006007686504855792,
+   "pointing_hi": 0.018356643356643356,
+   "gain": 0.2531739713942245,
+   "gain_lo": 0.23124353218369367,
+   "gain_hi": 0.2868288384109247,
+   "empty": 0.0
+  },
+  {
+   "cond": "centred",
+   "net": "few",
+   "method": "gradcam_mid",
+   "pointing": 0.04716981132075472,
+   "pointing_lo": 0.034511766981047874,
+   "pointing_hi": 0.06060606060606061,
+   "gain": 0.30458906814999787,
+   "gain_lo": 0.26863692286910107,
+   "gain_hi": 0.34490163769698945,
+   "empty": 0.0
+  },
+  {
+   "cond": "centred",
+   "net": "few",
+   "method": "shap",
+   "pointing": 0.8593481989708405,
+   "pointing_lo": 0.8378589583981741,
+   "pointing_hi": 0.8803884103296689,
+   "gain": 17.20267345613737,
+   "gain_lo": 16.16578333711748,
+   "gain_hi": 18.179571630407814,
+   "empty": 0.0
+  },
+  {
+   "cond": "centred",
+   "net": "few",
+   "method": "ig",
+   "pointing": 0.9442538593481989,
+   "pointing_lo": 0.9298512265417153,
+   "pointing_hi": 0.9576859175554862,
+   "gain": 41.117540533894484,
+   "gain_lo": 38.17455082699063,
+   "gain_hi": 43.83600198997642,
+   "empty": 0.0
+  },
+  {
+   "cond": "centred",
+   "net": "few",
+   "method": "occlusion",
+   "pointing": 0.6972555746140652,
+   "pointing_lo": 0.6669463568559955,
+   "pointing_hi": 0.7269475618810747,
+   "gain": 20.853335602469578,
+   "gain_lo": 19.484695882192543,
+   "gain_hi": 22.49865071587164,
+   "empty": 0.0
+  },
+  {
+   "cond": "centred",
+   "net": "random",
+   "method": "gradcam_usual",
+   "pointing": 0.048027444253859346,
+   "pointing_lo": 0.035003768920293075,
+   "pointing_hi": 0.06212338695811966,
+   "gain": 1.1385589855687674,
+   "gain_lo": 1.0600544842032378,
+   "gain_hi": 1.1955973307291667,
+   "empty": 0.0017152658662092624
+  },
+  {
+   "cond": "centred",
+   "net": "random",
+   "method": "gradcam",
+   "pointing": 0.08319039451114923,
+   "pointing_lo": 0.06677947089195499,
+   "pointing_hi": 0.10058700618627128,
+   "gain": 1.08682717327174,
+   "gain_lo": 0.9766495129293646,
+   "gain_hi": 1.1991123974383615,
+   "empty": 0.0017152658662092624
+  },
+  {
+   "cond": "centred",
+   "net": "random",
+   "method": "gradcam_mid",
+   "pointing": 0.08147512864493997,
+   "pointing_lo": 0.06557377049180328,
+   "pointing_hi": 0.09783794821530668,
+   "gain": 0.8790422642998565,
+   "gain_lo": 0.8178055737469647,
+   "gain_hi": 0.9684420792514055,
+   "empty": 0.0
+  },
+  {
+   "cond": "centred",
+   "net": "random",
+   "method": "shap",
+   "pointing": 0.2307032590051458,
+   "pointing_lo": 0.2044517724649629,
+   "pointing_hi": 0.2579239399160923,
+   "gain": 1.878591679882129,
+   "gain_lo": 1.798935128057954,
+   "gain_hi": 1.9764541107034246,
+   "empty": 0.0
+  },
+  {
+   "cond": "centred",
+   "net": "random",
+   "method": "ig",
+   "pointing": 0.34734133790737565,
+   "pointing_lo": 0.31715705634999,
+   "pointing_hi": 0.3767988869773746,
+   "gain": 3.558042553795116,
+   "gain_lo": 3.398249228317501,
+   "gain_hi": 3.712036465429155,
+   "empty": 0.0
+  },
+  {
+   "cond": "centred",
+   "net": "random",
+   "method": "occlusion",
+   "pointing": 0.2032590051457976,
+   "pointing_lo": 0.17964071856287425,
+   "pointing_hi": 0.22934368825765336,
+   "gain": 1.8908086957970627,
+   "gain_lo": 1.7763569581442038,
+   "gain_hi": 2.038648365162037,
+   "empty": 0.0
+  },
+  {
+   "cond": "shifted",
+   "net": "full",
+   "method": "gradcam_usual",
+   "pointing": 0.0634648370497427,
+   "pointing_lo": 0.04967399291503526,
+   "pointing_hi": 0.07820926754362606,
+   "gain": 1.1870478345480264,
+   "gain_lo": 1.0924532722024356,
+   "gain_hi": 1.2743497576032365,
+   "empty": 0.004288164665523156
+  },
+  {
+   "cond": "shifted",
+   "net": "full",
+   "method": "gradcam",
+   "pointing": 0.05060034305317324,
+   "pointing_lo": 0.03839263947899979,
+   "pointing_hi": 0.0633881221772861,
+   "gain": 0.45650522951415634,
+   "gain_lo": 0.39644086702325415,
+   "gain_hi": 0.4923517180652153,
+   "empty": 0.004288164665523156
+  },
+  {
+   "cond": "shifted",
+   "net": "full",
+   "method": "gradcam_mid",
+   "pointing": 0.0548885077186964,
+   "pointing_lo": 0.0427807486631016,
+   "pointing_hi": 0.06845871539044028,
+   "gain": 0.23680130282459116,
+   "gain_lo": 0.19355554414936985,
+   "gain_hi": 0.27227567072968306,
+   "empty": 0.007718696397941681
+  },
+  {
+   "cond": "shifted",
+   "net": "full",
+   "method": "shap",
+   "pointing": 0.823327615780446,
+   "pointing_lo": 0.7960029857420473,
+   "pointing_hi": 0.8500431637265236,
+   "gain": 13.636110267615726,
+   "gain_lo": 12.575544466087763,
+   "gain_hi": 14.505609487505408,
+   "empty": 0.0
+  },
+  {
+   "cond": "shifted",
+   "net": "full",
+   "method": "ig",
+   "pointing": 0.8876500857632933,
+   "pointing_lo": 0.8675428191113415,
+   "pointing_hi": 0.9066317626527051,
+   "gain": 27.129348965348868,
+   "gain_lo": 24.86536966311704,
+   "gain_hi": 29.923774743770096,
+   "empty": 0.0
+  },
+  {
+   "cond": "shifted",
+   "net": "full",
+   "method": "occlusion",
+   "pointing": 0.8636363636363636,
+   "pointing_lo": 0.8426669564952102,
+   "pointing_hi": 0.883496374585228,
+   "gain": 23.76654923235784,
+   "gain_lo": 21.703211466471355,
+   "gain_hi": 25.732919970948494,
+   "empty": 0.0
+  },
+  {
+   "cond": "shifted",
+   "net": "full",
+   "method": "centre_gaussian",
+   "pointing": 0.14922813036020582,
+   "pointing_lo": 0.12748263212569796,
+   "pointing_hi": 0.17220849409274042,
+   "gain": 6.134718930403067,
+   "gain_lo": 5.991988669312863,
+   "gain_hi": 6.277736352276513,
+   "empty": 0.0
+  },
+  {
+   "cond": "shifted",
+   "net": "full",
+   "method": "intensity",
+   "pointing": 0.10806174957118353,
+   "pointing_lo": 0.08898686722861268,
+   "pointing_hi": 0.1263977357658882,
+   "gain": 2.1639438070040873,
+   "gain_lo": 2.056364407504562,
+   "gain_hi": 2.271664511426995,
+   "empty": 0.0
+  },
+  {
+   "cond": "shifted",
+   "net": "few",
+   "method": "gradcam_usual",
+   "pointing": 0.04030874785591767,
+   "pointing_lo": 0.02839348943809458,
+   "pointing_hi": 0.053004202805439556,
+   "gain": 0.9015763402404842,
+   "gain_lo": 0.8485434977213542,
+   "gain_hi": 0.982504860070907,
+   "empty": 0.004288164665523156
+  },
+  {
+   "cond": "shifted",
+   "net": "few",
+   "method": "gradcam",
+   "pointing": 0.009433962264150943,
+   "pointing_lo": 0.004416863669110744,
+   "pointing_hi": 0.015127991700443927,
+   "gain": 0.5430715409122968,
+   "gain_lo": 0.4967621231079102,
+   "gain_hi": 0.5888486333856,
+   "empty": 0.004288164665523156
+  },
+  {
+   "cond": "shifted",
+   "net": "few",
+   "method": "gradcam_mid",
+   "pointing": 0.07804459691252144,
+   "pointing_lo": 0.06185409993450154,
+   "pointing_hi": 0.09540237397084601,
+   "gain": 0.49766770476388944,
+   "gain_lo": 0.42972509966804784,
+   "gain_hi": 0.5835833426310655,
+   "empty": 0.0
+  },
+  {
+   "cond": "shifted",
+   "net": "few",
+   "method": "shap",
+   "pointing": 0.7924528301886793,
+   "pointing_lo": 0.7662855969708214,
+   "pointing_hi": 0.8176228550072361,
+   "gain": 10.913085725808692,
+   "gain_lo": 10.087291654957484,
+   "gain_hi": 11.923814920972028,
+   "empty": 0.0
+  },
+  {
+   "cond": "shifted",
+   "net": "few",
+   "method": "ig",
+   "pointing": 0.8241852487135506,
+   "pointing_lo": 0.7998326652222717,
+   "pointing_hi": 0.848659677921844,
+   "gain": 21.97068747875849,
+   "gain_lo": 20.129661462195234,
+   "gain_hi": 23.50836686442669,
+   "empty": 0.0
+  },
+  {
+   "cond": "shifted",
+   "net": "few",
+   "method": "occlusion",
+   "pointing": 0.7967409948542024,
+   "pointing_lo": 0.7705592344027425,
+   "pointing_hi": 0.822204032470278,
+   "gain": 17.936459813032357,
+   "gain_lo": 16.04867289978781,
+   "gain_hi": 19.966096953741463,
+   "empty": 0.0
+  },
+  {
+   "cond": "shifted",
+   "net": "random",
+   "method": "gradcam_usual",
+   "pointing": 0.05317324185248713,
+   "pointing_lo": 0.03971837105120877,
+   "pointing_hi": 0.06702535473746157,
+   "gain": 0.9955197199237632,
+   "gain_lo": 0.9260153001354586,
+   "gain_hi": 1.070787989043339,
+   "empty": 0.009433962264150943
+  },
+  {
+   "cond": "shifted",
+   "net": "random",
+   "method": "gradcam",
+   "pointing": 0.04202401372212693,
+   "pointing_lo": 0.031328270031340165,
+   "pointing_hi": 0.05469017551369861,
+   "gain": 0.9664125936598058,
+   "gain_lo": 0.8740633392333984,
+   "gain_hi": 1.0680800818007612,
+   "empty": 0.009433962264150943
+  },
+  {
+   "cond": "shifted",
+   "net": "random",
+   "method": "gradcam_mid",
+   "pointing": 0.07718696397941681,
+   "pointing_lo": 0.06111717465707279,
+   "pointing_hi": 0.09363373262760392,
+   "gain": 0.9194434872066681,
+   "gain_lo": 0.8426405484559106,
+   "gain_hi": 0.9992672966113374,
+   "empty": 0.0
+  },
+  {
+   "cond": "shifted",
+   "net": "random",
+   "method": "shap",
+   "pointing": 0.2444253859348199,
+   "pointing_lo": 0.22008286438466707,
+   "pointing_hi": 0.2713527377032235,
+   "gain": 2.140427828892687,
+   "gain_lo": 2.0680529337417246,
+   "gain_hi": 2.2137595375821713,
+   "empty": 0.0
+  },
+  {
+   "cond": "shifted",
+   "net": "random",
+   "method": "ig",
+   "pointing": 0.30017152658662094,
+   "pointing_lo": 0.27390851040483094,
+   "pointing_hi": 0.3283120244386161,
+   "gain": 3.2278592116343217,
+   "gain_lo": 3.094110440910404,
+   "gain_hi": 3.3955323886027378,
+   "empty": 0.0
+  },
+  {
+   "cond": "shifted",
+   "net": "random",
+   "method": "occlusion",
+   "pointing": 0.20668953687821612,
+   "pointing_lo": 0.1833761258571599,
+   "pointing_hi": 0.23227515374918825,
+   "gain": 1.6747219765118877,
+   "gain_lo": 1.541537577566641,
+   "gain_hi": 1.7786737169538225,
+   "empty": 0.0
+  }
+ ],
+ "diffs": [
+  {
+   "cond": "centred",
+   "method": "gradcam",
+   "comparison": "vs centre blob",
+   "pointing_diff": -0.9639794168096055,
+   "lo": -0.9743180967555471,
+   "hi": -0.9525825571549534
+  },
+  {
+   "cond": "centred",
+   "method": "gradcam",
+   "comparison": "vs raw intensity",
+   "pointing_diff": -0.08576329331046312,
+   "lo": -0.1085281180345977,
+   "hi": -0.06332984628522631
+  },
+  {
+   "cond": "centred",
+   "method": "gradcam",
+   "comparison": "vs random network",
+   "pointing_diff": -0.04974271012006862,
+   "lo": -0.0677108864379085,
+   "hi": -0.03208375944388631
+  },
+  {
+   "cond": "centred",
+   "method": "gradcam",
+   "comparison": "few labels vs all labels",
+   "pointing_diff": -0.02144082332761578,
+   "lo": -0.03220681572304363,
+   "hi": -0.01134189956492885
+  },
+  {
+   "cond": "centred",
+   "method": "gradcam_usual",
+   "comparison": "vs centre blob",
+   "pointing_diff": -0.9245283018867925,
+   "lo": -0.9401643003512882,
+   "hi": -0.9074235807860263
+  },
+  {
+   "cond": "centred",
+   "method": "gradcam_usual",
+   "comparison": "vs raw intensity",
+   "pointing_diff": -0.04631217838765009,
+   "lo": -0.06990771453261525,
+   "hi": -0.021662153088630284
+  },
+  {
+   "cond": "centred",
+   "method": "gradcam_usual",
+   "comparison": "vs random network",
+   "pointing_diff": 0.0248713550600343,
+   "lo": 0.009381149413797536,
+   "hi": 0.04159445407279029
+  },
+  {
+   "cond": "centred",
+   "method": "gradcam_usual",
+   "comparison": "few labels vs all labels",
+   "pointing_diff": -0.028301886792452824,
+   "lo": -0.04672996535062623,
+   "hi": -0.011166479011998182
+  },
+  {
+   "cond": "centred",
+   "method": "shap",
+   "comparison": "vs centre blob",
+   "pointing_diff": -0.14065180102915953,
+   "lo": -0.1642199492086102,
+   "hi": -0.11654633473450857
+  },
+  {
+   "cond": "centred",
+   "method": "shap",
+   "comparison": "vs raw intensity",
+   "pointing_diff": 0.7375643224699828,
+   "lo": 0.7075446878688713,
+   "hi": 0.7665474839964346
+  },
+  {
+   "cond": "centred",
+   "method": "shap",
+   "comparison": "vs random network",
+   "pointing_diff": 0.6260720411663808,
+   "lo": 0.5952946061718681,
+   "hi": 0.658331404280393
+  },
+  {
+   "cond": "centred",
+   "method": "shap",
+   "comparison": "few labels vs all labels",
+   "pointing_diff": 0.002572898799313883,
+   "lo": -0.01929824561403504,
+   "hi": 0.023491910152983988
+  },
+  {
+   "cond": "centred",
+   "method": "ig",
+   "comparison": "vs centre blob",
+   "pointing_diff": -0.044596912521440824,
+   "lo": -0.05780466249462579,
+   "hi": -0.03125
+  },
+  {
+   "cond": "centred",
+   "method": "ig",
+   "comparison": "vs raw intensity",
+   "pointing_diff": 0.8336192109777015,
+   "lo": 0.8109575039088937,
+   "hi": 0.8557540483202161
+  },
+  {
+   "cond": "centred",
+   "method": "ig",
+   "comparison": "vs random network",
+   "pointing_diff": 0.6054888507718696,
+   "lo": 0.5750601836063565,
+   "hi": 0.6365219702414566
+  },
+  {
+   "cond": "centred",
+   "method": "ig",
+   "comparison": "few labels vs all labels",
+   "pointing_diff": -0.00857632933104635,
+   "lo": -0.024076434737175464,
+   "hi": 0.007766325158438089
+  },
+  {
+   "cond": "centred",
+   "method": "occlusion",
+   "comparison": "vs centre blob",
+   "pointing_diff": -0.28044596912521447,
+   "lo": -0.3078912616355848,
+   "hi": -0.2535433574614316
+  },
+  {
+   "cond": "centred",
+   "method": "occlusion",
+   "comparison": "vs raw intensity",
+   "pointing_diff": 0.5977701543739279,
+   "lo": 0.5650348058201612,
+   "hi": 0.6292579724857353
+  },
+  {
+   "cond": "centred",
+   "method": "occlusion",
+   "comparison": "vs random network",
+   "pointing_diff": 0.5137221269296741,
+   "lo": 0.4809472095799229,
+   "hi": 0.5463059182389847
+  },
+  {
+   "cond": "centred",
+   "method": "occlusion",
+   "comparison": "few labels vs all labels",
+   "pointing_diff": -0.019725557461406473,
+   "lo": -0.04861157161803707,
+   "hi": 0.009692272069239321
+  },
+  {
+   "cond": "shifted",
+   "method": "gradcam",
+   "comparison": "vs centre blob",
+   "pointing_diff": -0.09862778730703259,
+   "lo": -0.1188699309903992,
+   "hi": -0.07892290755950337
+  },
+  {
+   "cond": "shifted",
+   "method": "gradcam",
+   "comparison": "vs raw intensity",
+   "pointing_diff": -0.05746140651801029,
+   "lo": -0.0790129105811302,
+   "hi": -0.03480835961253718
+  },
+  {
+   "cond": "shifted",
+   "method": "gradcam",
+   "comparison": "vs random network",
+   "pointing_diff": 0.008576329331046316,
+   "lo": -0.006596865898368563,
+   "hi": 0.023156427001050778
+  },
+  {
+   "cond": "shifted",
+   "method": "gradcam",
+   "comparison": "few labels vs all labels",
+   "pointing_diff": -0.0411663807890223,
+   "lo": -0.054172231819249024,
+   "hi": -0.029021314551449462
+  },
+  {
+   "cond": "shifted",
+   "method": "gradcam_usual",
+   "comparison": "vs centre blob",
+   "pointing_diff": -0.08576329331046312,
+   "lo": -0.10602205258693809,
+   "hi": -0.06629294189367683
+  },
+  {
+   "cond": "shifted",
+   "method": "gradcam_usual",
+   "comparison": "vs raw intensity",
+   "pointing_diff": -0.044596912521440824,
+   "lo": -0.06672449443072247,
+   "hi": -0.020652715090897014
+  },
+  {
+   "cond": "shifted",
+   "method": "gradcam_usual",
+   "comparison": "vs random network",
+   "pointing_diff": 0.010291595197255574,
+   "lo": -0.006962879665650654,
+   "hi": 0.02638361552292478
+  },
+  {
+   "cond": "shifted",
+   "method": "gradcam_usual",
+   "comparison": "few labels vs all labels",
+   "pointing_diff": -0.023156089193825037,
+   "lo": -0.03947449642625081,
+   "hi": -0.006699191210005072
+  },
+  {
+   "cond": "shifted",
+   "method": "shap",
+   "comparison": "vs centre blob",
+   "pointing_diff": 0.6740994854202402,
+   "lo": 0.6419871419443215,
+   "hi": 0.704861424488568
+  },
+  {
+   "cond": "shifted",
+   "method": "shap",
+   "comparison": "vs raw intensity",
+   "pointing_diff": 0.7152658662092625,
+   "lo": 0.6849223131378137,
+   "hi": 0.7462710679237095
+  },
+  {
+   "cond": "shifted",
+   "method": "shap",
+   "comparison": "vs random network",
+   "pointing_diff": 0.5789022298456261,
+   "lo": 0.5472217766575008,
+   "hi": 0.6098525160805477
+  },
+  {
+   "cond": "shifted",
+   "method": "shap",
+   "comparison": "few labels vs all labels",
+   "pointing_diff": -0.030874785591766707,
+   "lo": -0.053075159259558365,
+   "hi": -0.008026468406148466
+  },
+  {
+   "cond": "shifted",
+   "method": "ig",
+   "comparison": "vs centre blob",
+   "pointing_diff": 0.7384219554030875,
+   "lo": 0.7084053982116543,
+   "hi": 0.7653196915572633
+  },
+  {
+   "cond": "shifted",
+   "method": "ig",
+   "comparison": "vs raw intensity",
+   "pointing_diff": 0.7795883361921098,
+   "lo": 0.7537356608196405,
+   "hi": 0.8052604738473402
+  },
+  {
+   "cond": "shifted",
+   "method": "ig",
+   "comparison": "vs random network",
+   "pointing_diff": 0.5874785591766724,
+   "lo": 0.5565784049463111,
+   "hi": 0.616358049369076
+  },
+  {
+   "cond": "shifted",
+   "method": "ig",
+   "comparison": "few labels vs all labels",
+   "pointing_diff": -0.0634648370497427,
+   "lo": -0.08411276384873072,
+   "hi": -0.04315840576919873
+  },
+  {
+   "cond": "shifted",
+   "method": "occlusion",
+   "comparison": "vs centre blob",
+   "pointing_diff": 0.7144082332761579,
+   "lo": 0.6852620193603651,
+   "hi": 0.7421104502810659
+  },
+  {
+   "cond": "shifted",
+   "method": "occlusion",
+   "comparison": "vs raw intensity",
+   "pointing_diff": 0.7555746140651801,
+   "lo": 0.7262311008239191,
+   "hi": 0.783646860570259
+  },
+  {
+   "cond": "shifted",
+   "method": "occlusion",
+   "comparison": "vs random network",
+   "pointing_diff": 0.6569468267581475,
+   "lo": 0.6264618730595526,
+   "hi": 0.6871208333333333
+  },
+  {
+   "cond": "shifted",
+   "method": "occlusion",
+   "comparison": "few labels vs all labels",
+   "pointing_diff": -0.06689536878216129,
+   "lo": -0.09179304819518996,
+   "hi": -0.043629942806981424
+  }
+ ],
+ "recognised": [
+  {
+   "cond": "centred",
+   "net": "few",
+   "share": 0.79073756432247,
+   "median_p": 0.9985402226448059
+  },
+  {
+   "cond": "centred",
+   "net": "full",
+   "share": 0.9279588336192109,
+   "median_p": 0.9991360008716583
+  },
+  {
+   "cond": "centred",
+   "net": "random",
+   "share": 0.7958833619210978,
+   "median_p": 0.5076371431350708
+  },
+  {
+   "cond": "shifted",
+   "net": "few",
+   "share": 0.4699828473413379,
+   "median_p": 0.3883002698421478
+  },
+  {
+   "cond": "shifted",
+   "net": "full",
+   "share": 0.5728987993138936,
+   "median_p": 0.715764969587326
+  },
+  {
+   "cond": "shifted",
+   "net": "random",
+   "share": 0.7958833619210978,
+   "median_p": 0.5076371431350708
+  }
+ ],
+ "pointing_recognised": [
+  {
+   "cond": "centred",
+   "method": "centre_gaussian",
+   "n": 1082,
+   "pointing": 0.9981515711645101
+  },
+  {
+   "cond": "centred",
+   "method": "gradcam",
+   "n": 1082,
+   "pointing": 0.034195933456561925
+  },
+  {
+   "cond": "centred",
+   "method": "gradcam_mid",
+   "n": 1082,
+   "pointing": 0.034195933456561925
+  },
+  {
+   "cond": "centred",
+   "method": "gradcam_usual",
+   "n": 1082,
+   "pointing": 0.07855822550831792
+  },
+  {
+   "cond": "centred",
+   "method": "ig",
+   "n": 1082,
+   "pointing": 0.9648798521256932
+  },
+  {
+   "cond": "centred",
+   "method": "intensity",
+   "n": 1082,
+   "pointing": 0.12384473197781885
+  },
+  {
+   "cond": "centred",
+   "method": "occlusion",
+   "n": 1082,
+   "pointing": 0.7375231053604436
+  },
+  {
+   "cond": "centred",
+   "method": "shap",
+   "n": 1082,
+   "pointing": 0.8743068391866913
+  },
+  {
+   "cond": "shifted",
+   "method": "centre_gaussian",
+   "n": 668,
+   "pointing": 0.2410179640718563
+  },
+  {
+   "cond": "shifted",
+   "method": "gradcam",
+   "n": 668,
+   "pointing": 0.08532934131736528
+  },
+  {
+   "cond": "shifted",
+   "method": "gradcam_mid",
+   "n": 668,
+   "pointing": 0.06736526946107785
+  },
+  {
+   "cond": "shifted",
+   "method": "gradcam_usual",
+   "n": 668,
+   "pointing": 0.09580838323353294
+  },
+  {
+   "cond": "shifted",
+   "method": "ig",
+   "n": 668,
+   "pointing": 0.9715568862275449
+  },
+  {
+   "cond": "shifted",
+   "method": "intensity",
+   "n": 668,
+   "pointing": 0.1377245508982036
+  },
+  {
+   "cond": "shifted",
+   "method": "occlusion",
+   "n": 668,
+   "pointing": 0.9655688622754491
+  },
+  {
+   "cond": "shifted",
+   "method": "shap",
+   "n": 668,
+   "pointing": 0.9476047904191617
+  }
+ ]
+}
